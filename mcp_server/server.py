@@ -6,7 +6,10 @@ from mcp.server import MCPServer
 
 mcp = MCPServer("Twiggy Genie")
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = os.getenv(
+    "API_URL",
+    "https://twiggy-genie-backend-zbgw.onrender.com"
+)
 
 def get_headers(token: str):
     return {
@@ -119,4 +122,11 @@ async def cancel_order(token: str, order_id: int):
         return response.json()
 
 if __name__ == "__main__":
-    mcp.run(transport="streamable-http", host="127.0.0.1", port=8001)
+    host = "0.0.0.0"
+    port = int(os.getenv("PORT", "8001"))
+
+    mcp.run(
+        transport="streamable-http",
+        host=host,
+        port=port
+    )
