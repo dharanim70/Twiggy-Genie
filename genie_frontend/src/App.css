@@ -1,0 +1,255 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f9f5;
+  color: #24352a;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background: #173d2b;
+  color: white;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.sidebar h2 {
+  font-size: 23px;
+}
+
+.tagline {
+  color: #c0d9c6;
+  font-size: 13px;
+}
+
+.side-info {
+  margin-top: 40px;
+}
+
+.side-info h4 {
+  color: #a9c5ae;
+  font-size: 12px;
+}
+
+.side-info p {
+  padding: 10px 5px;
+  font-size: 14px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  border-top: 1px solid #52735d;
+  padding-top: 20px;
+}
+
+.avatar {
+  background: #d6edc8;
+  color: #173d2b;
+  border-radius: 50%;
+  padding: 12px;
+}
+
+.profile small {
+  display: block;
+  color: #b9d0be;
+  margin-top: 5px;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+}
+
+.header {
+  min-height: 85px;
+  background: white;
+  border-bottom: 1px solid #e7ece5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 35px;
+}
+
+.header h3 {
+  margin: 0 0 7px;
+}
+
+.header span {
+  color: #29965a;
+  font-size: 12px;
+}
+
+.cart-button {
+  background: #eaf4e9;
+  padding: 12px 20px;
+  border-radius: 9px;
+}
+
+.chat-area {
+  max-width: 1100px;
+  margin: auto;
+  padding: 25px;
+}
+
+.welcome {
+  text-align: center;
+  margin: 25px 0 35px;
+}
+
+.food-icon {
+  font-size: 50px;
+}
+
+.welcome h1 {
+  color: #214d32;
+  font-size: 30px;
+}
+
+.welcome p {
+  color: #78847a;
+}
+
+.search-section,
+.content-section,
+.token-section {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  margin-bottom: 22px;
+  border: 1px solid #e6ece4;
+}
+
+.search-controls {
+  display: flex;
+  gap: 12px;
+}
+
+.search-controls select,
+.token-section input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #dce6da;
+  border-radius: 8px;
+}
+
+button {
+  cursor: pointer;
+}
+
+.search-controls button,
+.food-card button {
+  background: #28613c;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.status-message {
+  background: #eaf4e9;
+  color: #28553c;
+  padding: 14px;
+  border-radius: 9px;
+  margin-bottom: 22px;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.food-card {
+  border: 1px solid #e1e9df;
+  border-radius: 12px;
+  padding: 18px;
+  background: #fcfdfb;
+}
+
+.food-card h4 {
+  color: #214d32;
+  font-size: 17px;
+}
+
+.food-card p {
+  font-size: 13px;
+  color: #68766b;
+  overflow-wrap: anywhere;
+}
+
+.food-card button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.card-icon {
+  font-size: 32px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e6ece4;
+}
+
+.token-section input {
+  width: 100%;
+  margin: 10px 0;
+}
+
+.token-section small {
+  color: #78847a;
+}
+
+.footer-text {
+  text-align: center;
+  color: #929c91;
+  font-size: 12px;
+  margin-top: 25px;
+}
+
+@media (max-width: 700px) {
+  .sidebar {
+    display: none;
+  }
+
+  .header {
+    padding: 15px;
+  }
+
+  .chat-area {
+    padding: 15px;
+  }
+
+  .welcome h1 {
+    font-size: 23px;
+  }
+
+  .search-controls {
+    flex-direction: column;
+  }
+}
